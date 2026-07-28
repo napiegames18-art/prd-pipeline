@@ -1,0 +1,1 @@
+Build a real-time collaborative whiteboard application where multiple users can draw simultaneously, see each other's cursors, and save/load drawings. Should support basic shapes, freehand drawing, and text annotations.

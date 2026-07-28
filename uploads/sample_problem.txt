@@ -1,0 +1,15 @@
+HACKATHON PROBLEM STATEMENT
+
+Build an AI-powered interview preparation platform that helps job candidates practice technical interviews.
+
+Requirements:
+1. Users can select from a library of coding problems organized by difficulty (Easy, Medium, Hard) and topic (Arrays, Trees, Dynamic Programming, System Design).
+2. The platform provides a real-time code editor where users can write and run solutions.
+3. An AI interviewer asks follow-up questions, hints, and provides time-based nudges.
+4. After each session, the user receives a detailed performance report with: time per problem, code quality score, hints used, and improvement suggestions.
+5. The platform should support both solo practice and mock interview modes (paired with another user or AI).
+6. Users should be able to review past sessions with full playback of their code evolution.
+7. The system must handle 1000+ concurrent users during peak hackathon usage.
+8. Mobile-responsive web app (no native app required).
+9. Data persistence: user profiles, session history, leaderboards.
+10. Integration with GitHub to auto-import a user's public repositories for personalized problem recommendations.

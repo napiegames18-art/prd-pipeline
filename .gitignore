@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+node_modules/
+dist/
+.env
+prd_artifacts/
+*.pdf
+.vscode/
